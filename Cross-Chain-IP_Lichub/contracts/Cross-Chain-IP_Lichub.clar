@@ -167,7 +167,6 @@
 )
 
 ;; Public Functions
-
 ;; Initialize the contract (must be called first)
 (define-public (initialize)
   (begin
