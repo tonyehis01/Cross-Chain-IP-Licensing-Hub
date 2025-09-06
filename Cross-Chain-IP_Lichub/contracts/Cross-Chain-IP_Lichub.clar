@@ -72,7 +72,6 @@
     max-usage: uint
   }
 )
-
 ;; Cross-Chain Bridges: manages supported blockchain bridges
 (define-map cross-chain-bridges
   (string-ascii 20) ;; Chain ID
