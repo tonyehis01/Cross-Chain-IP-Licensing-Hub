@@ -361,7 +361,6 @@
     )
   )
 )
-
 ;; Transfer license ownership (if transferable)
 (define-public (transfer-license (license-id uint) (new-licensee principal))
   (let ((license (unwrap! (map-get? active-licenses license-id) ERR_NOT_FOUND))
