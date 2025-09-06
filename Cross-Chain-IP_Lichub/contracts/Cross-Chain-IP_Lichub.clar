@@ -54,7 +54,6 @@
     attribution-required: bool
   }
 )
-
 ;; Active Licenses: tracks issued licenses
 (define-map active-licenses
   uint ;; License ID
