@@ -175,7 +175,6 @@
     (ok true)
   )
 )
-
 ;; Advance block counter manually (for testing and progression)
 (define-public (advance-block)
   (begin
