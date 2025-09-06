@@ -137,7 +137,6 @@
     new-block
   )
 )
-
 ;; Update royalty tracking
 (define-private (update-royalty-tracking (ip-id uint) (amount uint))
   (let (
