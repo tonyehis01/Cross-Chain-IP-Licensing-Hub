@@ -129,7 +129,6 @@
     (+ start-time (* current-block SECONDS_PER_BLOCK))
   )
 )
-
 ;; Increment block counter (called with each major operation)
 (define-private (increment-block-counter)
   (let ((new-block (+ (var-get current-block-counter) u1)))
