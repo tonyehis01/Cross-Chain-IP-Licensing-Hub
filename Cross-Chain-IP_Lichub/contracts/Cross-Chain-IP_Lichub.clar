@@ -228,7 +228,6 @@
     )
   )
 )
-
 ;; Set licensing terms for an IP
 (define-public (set-license-terms
   (ip-id uint)
