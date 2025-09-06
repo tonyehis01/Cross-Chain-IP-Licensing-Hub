@@ -389,7 +389,6 @@
     )
   )
 )
-
 ;; Register cross-chain bridge
 (define-public (register-bridge
   (target-chain-id (string-ascii 20))
