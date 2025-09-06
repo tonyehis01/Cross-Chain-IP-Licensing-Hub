@@ -41,7 +41,6 @@
     supported-chains: (list 10 (string-ascii 20))
   }
 )
-
 ;; License Terms: defines licensing terms for each IP
 (define-map license-terms
   uint ;; IP ID
