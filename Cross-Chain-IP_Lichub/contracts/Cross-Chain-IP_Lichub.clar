@@ -82,7 +82,6 @@
     supported-operations: (list 5 (string-ascii 20))
   }
 )
-
 ;; Royalty Tracking: tracks royalty payments
 (define-map royalty-payments
   {ip-id: uint, period: uint} ;; Composite key
