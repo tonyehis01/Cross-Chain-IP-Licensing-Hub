@@ -106,7 +106,6 @@
 )
 
 ;; Private Functions
-
 ;; Initialize contract (should be called once after deployment)
 (define-private (initialize-contract)
   (if (not (var-get is-initialized))
