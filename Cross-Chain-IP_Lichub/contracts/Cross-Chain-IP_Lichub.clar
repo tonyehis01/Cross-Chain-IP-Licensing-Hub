@@ -261,7 +261,6 @@
     )
   )
 )
-
 ;; Purchase a license for an IP
 (define-public (purchase-license
   (ip-id uint)
